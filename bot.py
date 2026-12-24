@@ -11,7 +11,7 @@ from telegram.ext import (
 
 # === እዚህ ጋር የራስዎን መረጃ ያስገቡ ===
 BOT_TOKEN = "YOUR_BOT_TOKEN_HERE"  # ከ @BotFather ያገኙት ቶክን
-ADMIN_ID = 123456789  # የእርስዎ የቴሌግራም User ID (ከ @userinfobot ማግኘት ይችላሉ)
+ADMIN_ID =8863357122# የእርስዎ የቴሌግራም User ID (ከ @userinfobot ማግኘት ይችላሉ)
 
 # የUC ፓኬጆች እና ዋጋዎች (እንደፈለጉት መቀየር ይችላሉ)
 UC_PACKAGES = {
